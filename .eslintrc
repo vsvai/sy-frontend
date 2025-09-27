@@ -1,0 +1,10 @@
+{
+  "extends": [
+    "@antfu",
+    // "plugin:vue/vue3-recommended",
+    // "eslint:recommended",
+    "prettier"
+    // "eslint-import-resolver-typescript"
+  ],
+  "no-console": false
+}
